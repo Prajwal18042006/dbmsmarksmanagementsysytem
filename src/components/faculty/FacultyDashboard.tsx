@@ -17,11 +17,33 @@ interface FacultyDashboardProps {
 }
 
 const mockStudents = [
-  { id: "1", rollNumber: "ST001", name: "John Doe", semester: 6, course: "Computer Science" },
-  { id: "2", rollNumber: "ST002", name: "Jane Smith", semester: 6, course: "Computer Science" },
-  { id: "3", rollNumber: "ST003", name: "Mike Johnson", semester: 6, course: "Computer Science" },
-  { id: "4", rollNumber: "ST004", name: "Sarah Wilson", semester: 6, course: "Computer Science" },
+  { id: "1", rollNumber: "ST001", name: "Prajwal Jagtap", semester: 6, course: "ENTC" },
+  { id: "2", rollNumber: "ST002", name: "Pratik Yadav", semester: 6, course: "ENTC" },
+  { id: "3", rollNumber: "ST003", name: "Shardul Makpure", semester: 6, course: "ENTC" },
+  { id: "4", rollNumber: "ST004", name: "Ameya Achalla", semester: 6, course: "ENTC" },
+  { id: "5", rollNumber: "ST005", name: "Atharva Dopase", semester: 6, course: "ENTC" },
+  { id: "6", rollNumber: "ST006", name: "Harshal Mane", semester: 6, course: "ENTC" },
+  { id: "7", rollNumber: "ST007", name: "Mihir Patwardhan", semester: 6, course: "ENTC" },
+  { id: "8", rollNumber: "ST008", name: "Payal Somavanshi", semester: 6, course: "ENTC" },
+  { id: "9", rollNumber: "ST009", name: "Pranav Kodlinge", semester: 6, course: "ENTC" },
+  { id: "10", rollNumber: "ST010", name: "Sarthak Inamdar", semester: 6, course: "ENTC" },
+  { id: "11", rollNumber: "ST011", name: "Viraj Padval", semester: 6, course: "ENTC" },
+  { id: "12", rollNumber: "ST012", name: "Gauri Patil", semester: 6, course: "ENTC" },
+  { id: "13", rollNumber: "ST013", name: "Aayush Angal", semester: 6, course: "ENTC" },
+  { id: "14", rollNumber: "ST014", name: "Ananda Rokade", semester: 6, course: "ENTC" },
+  { id: "15", rollNumber: "ST015", name: "Suvarna Khindikar", semester: 6, course: "ENTC" },
+  { id: "16", rollNumber: "ST016", name: "Vansh Gaikwad", semester: 6, course: "ENTC" },
+  { id: "17", rollNumber: "ST017", name: "Sadashiv Mahal", semester: 6, course: "ENTC" },
+  { id: "18", rollNumber: "ST018", name: "Alhad", semester: 6, course: "ENTC" },
+  { id: "19", rollNumber: "ST019", name: "Geetika Mishra", semester: 6, course: "ENTC" },
+  { id: "20", rollNumber: "ST020", name: "Dipak Deshmane", semester: 6, course: "ENTC" },
+  { id: "21", rollNumber: "ST021", name: "Moksh Sonigara", semester: 6, course: "ENTC" },
+  { id: "22", rollNumber: "ST022", name: "Chaitanya Kulkarni", semester: 6, course: "ENTC" },
+  { id: "23", rollNumber: "ST023", name: "Tejas Pise", semester: 6, course: "ENTC" }
 ];
+
+export default mockStudents;
+
 
 const mockSubjects = [
   { id: "1", name: "Data Structures", credits: 4, semester: 6 },
@@ -245,7 +267,7 @@ export const FacultyDashboard = ({ user, onLogout }: FacultyDashboardProps) => {
             <Users className="h-8 w-8 text-white drop-shadow-lg" />
             <div>
               <h1 className="text-2xl font-bold text-white drop-shadow-lg">Faculty Portal</h1>
-              <p className="text-gray-200 drop-shadow-md">Welcome back, {user.name}</p>
+              <p className="text-gray-200 drop-shadow-md">Welcome back, {'Dr patil'}</p>
             </div>
           </div>
           <Button variant="outline" onClick={onLogout} className="bg-white/10 border-white/20 text-white hover:bg-white/20 font-semibold">
@@ -266,11 +288,11 @@ export const FacultyDashboard = ({ user, onLogout }: FacultyDashboardProps) => {
           <CardContent>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
               <div className="text-center">
-                <div className="text-xl font-bold text-cyan-400 drop-shadow-lg">{user.employeeId}</div>
+                <div className="text-xl font-bold text-cyan-400 drop-shadow-lg">{45}</div>
                 <div className="text-sm text-gray-300">Employee ID</div>
               </div>
               <div className="text-center">
-                <div className="text-xl font-bold text-cyan-400 drop-shadow-lg">{user.department}</div>
+                <div className="text-xl font-bold text-cyan-400 drop-shadow-lg">{'ENTC'}</div>
                 <div className="text-sm text-gray-300">Department</div>
               </div>
               <div className="text-center">

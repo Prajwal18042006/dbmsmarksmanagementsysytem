@@ -12,23 +12,79 @@ interface AdminDashboardProps {
   onLogout: () => void;
 }
 
+// const mockStudents = [
+//   { id: "1", rollNumber: "ST001", name: "John Doe", semester: 6, course: "Computer Science", gpa: "8.5" },
+//   { id: "2", rollNumber: "ST002", name: "Jane Smith", semester: 6, course: "Computer Science", gpa: "9.2" },
+//   { id: "3", rollNumber: "ST003", name: "Mike Johnson", semester: 6, course: "Computer Science", gpa: "7.8" },
+//   { id: "4", rollNumber: "ST004", name: "Sarah Wilson", semester: 6, course: "Computer Science", gpa: "8.9" },
+// ];
+
+
 const mockStudents = [
-  { id: "1", rollNumber: "ST001", name: "John Doe", semester: 6, course: "Computer Science", gpa: "8.5" },
-  { id: "2", rollNumber: "ST002", name: "Jane Smith", semester: 6, course: "Computer Science", gpa: "9.2" },
-  { id: "3", rollNumber: "ST003", name: "Mike Johnson", semester: 6, course: "Computer Science", gpa: "7.8" },
-  { id: "4", rollNumber: "ST004", name: "Sarah Wilson", semester: 6, course: "Computer Science", gpa: "8.9" },
+  { id: "1", rollNumber: "ST001", name: "Prajwal Jagtap", semester: 6, course: "ENTC" },
+  { id: "2", rollNumber: "ST002", name: "Pratik Yadav", semester: 6, course: "ENTC" },
+  { id: "3", rollNumber: "ST003", name: "Shardul Makpure", semester: 6, course: "ENTC" },
+  { id: "4", rollNumber: "ST004", name: "Ameya Achalla", semester: 6, course: "ENTC" },
+  { id: "5", rollNumber: "ST005", name: "Atharva Dopase", semester: 6, course: "ENTC" },
+  { id: "6", rollNumber: "ST006", name: "Harshal Mane", semester: 6, course: "ENTC" },
+  { id: "7", rollNumber: "ST007", name: "Mihir Patwardhan", semester: 6, course: "ENTC" },
+  { id: "8", rollNumber: "ST008", name: "Payal Somavanshi", semester: 6, course: "ENTC" },
+  { id: "9", rollNumber: "ST009", name: "Pranav Kodlinge", semester: 6, course: "ENTC" },
+  { id: "10", rollNumber: "ST010", name: "Sarthak Inamdar", semester: 6, course: "ENTC" },
+  { id: "11", rollNumber: "ST011", name: "Viraj Padval", semester: 6, course: "ENTC" },
+  { id: "12", rollNumber: "ST012", name: "Gauri Patil", semester: 6, course: "ENTC" },
+  { id: "13", rollNumber: "ST013", name: "Aayush Angal", semester: 6, course: "ENTC" },
+  { id: "14", rollNumber: "ST014", name: "Ananda Rokade", semester: 6, course: "ENTC" },
+  { id: "15", rollNumber: "ST015", name: "Suvarna Khindikar", semester: 6, course: "ENTC" },
+  { id: "16", rollNumber: "ST016", name: "Vansh Gaikwad", semester: 6, course: "ENTC" },
+  { id: "17", rollNumber: "ST017", name: "Sadashiv Mahal", semester: 6, course: "ENTC" },
+  { id: "18", rollNumber: "ST018", name: "Alhad", semester: 6, course: "ENTC" },
+  { id: "19", rollNumber: "ST019", name: "Geetika Mishra", semester: 6, course: "ENTC" },
+  { id: "20", rollNumber: "ST020", name: "Dipak Deshmane", semester: 6, course: "ENTC" },
+  { id: "21", rollNumber: "ST021", name: "Moksh Sonigara", semester: 6, course: "ENTC" },
+  { id: "22", rollNumber: "ST022", name: "Chaitanya Kulkarni", semester: 6, course: "ENTC" },
+  { id: "23", rollNumber: "ST023", name: "Tejas Pise", semester: 6, course: "ENTC" }
 ];
 
-const mockFaculty = [
-  { id: "1", employeeId: "FAC001", name: "Dr. Smith", department: "Computer Science", subjects: 3 },
-  { id: "2", employeeId: "FAC002", name: "Dr. Johnson", department: "Mathematics", subjects: 2 },
-  { id: "3", employeeId: "FAC003", name: "Dr. Brown", department: "Physics", subjects: 4 },
+
+
+
+// const mockFaculty = [
+//   { id: "1", employeeId: "FAC001", name: "Dr. Smith", department: "Computer Science", subjects: 3 },
+//   { id: "2", employeeId: "FAC002", name: "Dr. Johnson", department: "Mathematics", subjects: 2 },
+//   { id: "3", employeeId: "FAC003", name: "Dr. Brown", department: "Physics", subjects: 4 },
+// ];
+
+const  mockFaculty= [
+  { id: "1", employeeId: "ENG001", name: "Dr. Patel", department: "Computer Engineering", subjects: 4 },
+  { id: "2", employeeId: "ENG002", name: "Dr. Kumar", department: "Mechanical Engineering", subjects: 3 },
+  { id: "3", employeeId: "ENG003", name: "Dr. Sharma", department: "Electrical Engineering", subjects: 5 },
+  { id: "4", employeeId: "ENG004", name: "Dr. Reddy", department: "Civil Engineering", subjects: 2 },
+  { id: "5", employeeId: "ENG005", name: "Dr. Singh", department: "Electronics & Communication", subjects: 3 },
+  { id: "6", employeeId: "ENG006", name: "Dr. Verma", department: "Computer Engineering", subjects: 4 },
+  { id: "7", employeeId: "ENG007", name: "Dr. Rao", department: "Mechanical Engineering", subjects: 3 },
+  { id: "8", employeeId: "ENG008", name: "Dr. Mehta", department: "Electrical Engineering", subjects: 4 },
+  { id: "9", employeeId: "ENG009", name: "Dr. Iyer", department: "Civil Engineering", subjects: 2 },
+  { id: "10", employeeId: "ENG010", name: "Dr. Desai", department: "Electronics & Communication", subjects: 3 },
 ];
+
+// const mockResults = [
+//   { id: "1", studentName: "John Doe", subject: "Data Structures", grade: "A", submittedBy: "Dr. Smith", date: "2024-01-15" },
+//   { id: "2", studentName: "Jane Smith", subject: "Algorithms", grade: "A+", submittedBy: "Dr. Smith", date: "2024-01-14" },
+//   { id: "3", studentName: "Mike Johnson", subject: "Database Systems", grade: "B+", submittedBy: "Dr. Johnson", date: "2024-01-13" },
+// ];
 
 const mockResults = [
-  { id: "1", studentName: "John Doe", subject: "Data Structures", grade: "A", submittedBy: "Dr. Smith", date: "2024-01-15" },
-  { id: "2", studentName: "Jane Smith", subject: "Algorithms", grade: "A+", submittedBy: "Dr. Smith", date: "2024-01-14" },
-  { id: "3", studentName: "Mike Johnson", subject: "Database Systems", grade: "B+", submittedBy: "Dr. Johnson", date: "2024-01-13" },
+  { id: "1", studentName: "John Doe", subject: "Data Structures", grade: "A", submittedBy: "Dr. Patel", date: "2024-01-15" },
+  { id: "2", studentName: "Jane Smith", subject: "Algorithms", grade: "A+", submittedBy: "Dr. Patel", date: "2024-01-14" },
+  { id: "3", studentName: "Mike Johnson", subject: "Database Systems", grade: "B+", submittedBy: "Dr. Kumar", date: "2024-01-13" },
+  { id: "4", studentName: "Emily Davis", subject: "Operating Systems", grade: "A-", submittedBy: "Dr. Sharma", date: "2024-01-12" },
+  { id: "5", studentName: "William Brown", subject: "Computer Networks", grade: "B", submittedBy: "Dr. Reddy", date: "2024-01-11" },
+  { id: "6", studentName: "Olivia Wilson", subject: "Microprocessors", grade: "A+", submittedBy: "Dr. Singh", date: "2024-01-10" },
+  { id: "7", studentName: "James Miller", subject: "Digital Electronics", grade: "B-", submittedBy: "Dr. Verma", date: "2024-01-09" },
+  { id: "8", studentName: "Sophia Moore", subject: "Software Engineering", grade: "A", submittedBy: "Dr. Rao", date: "2024-01-08" },
+  { id: "9", studentName: "Daniel Taylor", subject: "Embedded Systems", grade: "B+", submittedBy: "Dr. Mehta", date: "2024-01-07" },
+  { id: "10", studentName: "Isabella Anderson", subject: "Computer Graphics", grade: "A-", submittedBy: "Dr. Desai", date: "2024-01-06" },
 ];
 
 export const AdminDashboard = ({ user, onLogout }: AdminDashboardProps) => {
